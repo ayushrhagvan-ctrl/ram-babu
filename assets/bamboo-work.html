@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bamboo Work | LIFO Smart Gardener</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { background-image: url('assets/bamboo_work.jpg'); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html" class="logo-text">
+                <img src="assets/logo.jpg" alt="LIFO Smart Gardener Logo" class="logo-img">
+                LIFO <span>Smart Gardener</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="#" class="btn btn-primary book-btn">Book Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>Bamboo Work</h1>
+    </div>
+
+    <div class="page-content">
+        <h2>Premium Bamboo Solutions</h2>
+        <p>Experience the natural beauty and sustainability of bamboo. We are experts in complete bamboo works, offering highly durable and aesthetically pleasing solutions for homes, resorts, and commercial spaces.</p>
+        <p>Our bamboo craftsmen build stunning structures that stand the test of time:</p>
+        <ul>
+            <li>✔ Authentic Bamboo Cottages</li>
+            <li>✔ Natural Bamboo Fencing and Screening</li>
+            <li>✔ Bamboo Furniture and Decor elements</li>
+            <li>✔ Eco-friendly outdoor installations</li>
+        </ul>
+        <br>
+        <a href="#" class="btn btn-primary book-btn">Book a Site Visit</a>
+    </div>
+
+    <!-- Image Gallery Section -->
+    <section class="gallery-section">
+        <div class="text-center">
+            <h2>Our Project Gallery</h2>
+            <p>Take a look at some of our actual bamboo cottages and fencing installations across India.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="assets/bamboo_work.jpg" alt="Bamboo Work Project"></div>
+            <div class="gallery-item"><img src="assets/bamboo_user_1.jpg" alt="Bamboo Bedroom Decor"></div>
+            <div class="gallery-item"><img src="assets/bamboo_user_2.jpg" alt="Bamboo Cottage Exterior"></div>
+            <div class="gallery-item"><img src="assets/bamboo_user_3.jpg" alt="Bamboo Cottage Entrance"></div>
+            <div class="gallery-item"><img src="assets/bamboo_user_4.jpg" alt="Bamboo Balcony Railings"></div>
+            <div class="gallery-item"><img src="assets/bamboo_user_5.jpg" alt="Bamboo Roof Details"></div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 style="margin-bottom: 20px; color: var(--primary-dark);">Book a Consultation</h3>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required>
+                </div>
+                <div class="form-group">
+                    <label>Service Required</label>
+                    <input type="text" value="Bamboo Work" readonly style="background:#eee;">
+                </div>
+                <div class="form-group">
+                    <label>Project Details / Address</label>
+                    <textarea required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFO Smart Gardener — India's Premier Landscaping & Bamboo Solutions</title>
+    <meta name="description" content="LIFO Smart Gardener — India's most trusted premium landscaping, terrace garden, bamboo cottage, pergola, and park development company. Serving Ranchi and all of India.">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="logo">
+            <a href="index.html" class="logo-text">
+                <img src="assets/logo.jpg" alt="LIFO Smart Gardener Logo" class="logo-img">
+                LIFO <span>Smart Gardener</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">About Us</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="btn btn-primary book-btn">Book Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ============ HERO SLIDER ============ -->
+    <section class="hero-slider">
+        <div class="slider-wrapper" id="sliderWrapper">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('assets/hero_bg.jpg');">
+                <div class="slide-content">
+                    <p class="slide-tag">🌿 India's #1 Landscaping Studio</p>
+                    <h1>Where Nature Meets <span class="text-gradient">Luxury</span></h1>
+                    <p class="slide-desc">Transform every inch of your space into a breathtaking oasis. LIFO Smart Gardener crafts living masterpieces — from serene terrace gardens to grand bamboo estates.</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary book-btn">Book Free Consultation</a>
+                        <a href="#services" class="btn btn-ghost">Explore Our Work</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('assets/bamboo_work.jpg');">
+                <div class="slide-content">
+                    <p class="slide-tag">🎋 Authentic Bamboo Craftsmanship</p>
+                    <h1>Premium Bamboo <span class="text-gradient">Cottages & Fencing</span></h1>
+                    <p class="slide-desc">Hand-crafted with precision, our bamboo structures blend traditional artisanship with contemporary design. Eco-friendly, durable, and extraordinarily beautiful.</p>
+                    <div class="hero-buttons">
+                        <a href="bamboo-work.html" class="btn btn-primary">View Bamboo Work</a>
+                        <a href="#" class="btn btn-ghost book-btn">Book a Site Visit</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('assets/office_landscaping.jpg');">
+                <div class="slide-content">
+                    <p class="slide-tag">🏢 Trusted by India's Biggest Corporations</p>
+                    <h1>Corporate <span class="text-gradient">Green Spaces</span> Redefined</h1>
+                    <p class="slide-desc">We've transformed the campuses of Reliance, TCS, Infosys, and more. Elevate your workspace with lush, professional-grade landscaping that inspires productivity.</p>
+                    <div class="hero-buttons">
+                        <a href="office-landscaping.html" class="btn btn-primary">Corporate Projects</a>
+                        <a href="#" class="btn btn-ghost book-btn">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('assets/park_development.jpg');">
+                <div class="slide-content">
+                    <p class="slide-tag">🌳 Large-Scale Park Development</p>
+                    <h1>Building India's Most <span class="text-gradient">Beautiful Parks</span></h1>
+                    <p class="slide-desc">From city parks to residential complexes, we design and build stunning green spaces that become the heartbeat of communities. Every project is a legacy.</p>
+                    <div class="hero-buttons">
+                        <a href="park-development.html" class="btn btn-primary">See Our Parks</a>
+                        <a href="#" class="btn btn-ghost book-btn">Discuss Your Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <button class="slider-btn prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots" id="sliderDots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll to Explore</span>
+            <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+        </div>
+    </section>
+
+    <!-- ============ STATS COUNTER SECTION ============ -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-plus">+</div>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                <div class="stat-number" data-target="10">0</div>
+                <div class="stat-plus">+</div>
+                <p>Corporate Giants Served</p>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                <div class="stat-number" data-target="8">0</div>
+                <div class="stat-plus">+</div>
+                <p>Years of Excellence</p>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-plus">%</div>
+                <p>Client Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES CATEGORIES (untouched) ============ -->
+    <section id="services" class="section">
+        <div class="text-center" data-aos="fade-up">
+            <p class="section-tag">What We Do</p>
+            <h2>Our Premium Services</h2>
+            <p class="section-subtitle">Select a service to discover how we craft magnificent, living spaces tailored just for you — from intimate home gardens to grand corporate landscapes.</p>
+        </div>
+        <div class="categories-grid">
+            <div class="category-card" data-aos="fade-up" data-aos-delay="100" onclick="window.location.href='home-landscaping.html'">
+                <img src="assets/home_landscaping.jpg" alt="Home Landscaping">
+                <div class="category-card-content">
+                    <h3>Home Landscaping</h3>
+                    <p>Beautiful, customized garden spaces for your home.</p>
+                </div>
+            </div>
+            <div class="category-card" data-aos="fade-up" data-aos-delay="200" onclick="window.location.href='pergola-gazebo.html'">
+                <img src="assets/pergola_gazebo.jpg" alt="Pergola / Gazebo">
+                <div class="category-card-content">
+                    <h3>Pergola / Gazebo</h3>
+                    <p>Elegant outdoor structures for relaxation and entertainment.</p>
+                </div>
+            </div>
+            <div class="category-card" data-aos="fade-up" data-aos-delay="300" onclick="window.location.href='park-development.html'">
+                <img src="assets/park_development.jpg" alt="Park Development">
+                <div class="category-card-content">
+                    <h3>Park Development</h3>
+                    <p>Large-scale public and private park landscaping.</p>
+                </div>
+            </div>
+            <div class="category-card" data-aos="fade-up" data-aos-delay="400" onclick="window.location.href='office-landscaping.html'">
+                <img src="assets/office_landscaping.jpg" alt="Office Landscaping">
+                <div class="category-card-content">
+                    <h3>Office Landscaping</h3>
+                    <p>Professional, inspiring green spaces for corporate environments.</p>
+                </div>
+            </div>
+            <div class="category-card" data-aos="fade-up" data-aos-delay="500" onclick="window.location.href='maintenance.html'">
+                <img src="assets/maintenance.jpg" alt="Maintenance">
+                <div class="category-card-content">
+                    <h3>Maintenance</h3>
+                    <p>Expert care to keep your gardens lush and beautiful year-round.</p>
+                </div>
+            </div>
+            <div class="category-card" data-aos="fade-up" data-aos-delay="600" onclick="window.location.href='bamboo-work.html'">
+                <img src="assets/bamboo_work.jpg" alt="Bamboo Work">
+                <div class="category-card-content">
+                    <h3>Bamboo Work</h3>
+                    <p>Sustainable, premium bamboo cottages and fencing solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section id="why-us" class="why-us-section">
+        <div class="why-us-inner">
+            <div class="why-us-text" data-aos="fade-right">
+                <p class="section-tag">Why LIFO?</p>
+                <h2>We Don't Just Build Gardens.<br>We Craft <span class="text-gradient">Living Art.</span></h2>
+                <p class="why-desc">For over 8 years, LIFO Smart Gardener has been Ranchi's most trusted name in premium landscaping. Every blade of grass, every bamboo pole, every stone pathway — is placed with intention, craftsmanship, and deep respect for nature.</p>
+                <div class="why-features">
+                    <div class="feature-item" data-aos="fade-right" data-aos-delay="100">
+                        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                        <div>
+                            <h4>100% Eco-Friendly Materials</h4>
+                            <p>We use only sustainable, natural materials — zero chemical shortcuts.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item" data-aos="fade-right" data-aos-delay="200">
+                        <div class="feature-icon"><i class="fas fa-medal"></i></div>
+                        <div>
+                            <h4>8+ Years of Proven Excellence</h4>
+                            <p>From humble beginnings to building India's landmark green projects.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item" data-aos="fade-right" data-aos-delay="300">
+                        <div class="feature-icon"><i class="fas fa-drafting-compass"></i></div>
+                        <div>
+                            <h4>Custom-Designed for Every Space</h4>
+                            <p>No two projects are alike. Every design is unique to your vision.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item" data-aos="fade-right" data-aos-delay="400">
+                        <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                        <div>
+                            <h4>End-to-End Service & Support</h4>
+                            <p>From consultation to completion and ongoing maintenance — we're with you.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-primary book-btn" style="margin-top:2rem;">Start Your Project Today</a>
+            </div>
+            <div class="why-us-images" data-aos="fade-left" data-aos-delay="200">
+                <div class="why-img-grid">
+                    <img src="assets/home_landscaping_2.jpg" alt="Premium landscaping" class="why-img why-img-big">
+                    <img src="assets/pergola_gazebo_2.jpg" alt="Gazebo design" class="why-img why-img-sm">
+                    <img src="assets/park_development_2.jpg" alt="Park project" class="why-img why-img-sm">
+                    <img src="assets/maintenance_2.jpg" alt="Garden maintenance" class="why-img why-img-sm">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FEATURED PROJECTS SHOWCASE ============ -->
+    <section class="projects-section">
+        <div class="text-center" data-aos="fade-up">
+            <p class="section-tag">Our Portfolio</p>
+            <h2>Featured <span class="text-gradient">Projects</span></h2>
+            <p class="section-subtitle">A glimpse of our finest work — where every project is a testament to passion, precision, and premium craftsmanship.</p>
+        </div>
+        <div class="projects-masonry" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-item project-big">
+                <img src="assets/home_landscaping_3.jpg" alt="Luxury Terrace Garden, Ranchi">
+                <div class="project-overlay">
+                    <h3>Luxury Terrace Garden</h3>
+                    <p>Residential Project, Ranchi</p>
+                    <span class="project-tag">Home Landscaping</span>
+                </div>
+            </div>
+            <div class="project-item">
+                <img src="assets/bamboo_user_2.jpg" alt="Bamboo Cottage Resort">
+                <div class="project-overlay">
+                    <h3>Bamboo Cottage Resort</h3>
+                    <p>Eco Resort, Jharkhand</p>
+                    <span class="project-tag">Bamboo Work</span>
+                </div>
+            </div>
+            <div class="project-item">
+                <img src="assets/office_landscaping_2.jpg" alt="Corporate Campus Green">
+                <div class="project-overlay">
+                    <h3>Corporate Campus Greening</h3>
+                    <p>IT Park, Mumbai</p>
+                    <span class="project-tag">Office Landscaping</span>
+                </div>
+            </div>
+            <div class="project-item">
+                <img src="assets/pergola_gazebo_3.jpg" alt="Garden Pergola">
+                <div class="project-overlay">
+                    <h3>Garden Pergola Paradise</h3>
+                    <p>Private Villa, Delhi</p>
+                    <span class="project-tag">Pergola / Gazebo</span>
+                </div>
+            </div>
+            <div class="project-item">
+                <img src="assets/park_development_3.jpg" alt="City Park Development">
+                <div class="project-overlay">
+                    <h3>City Park Transformation</h3>
+                    <p>Municipal Project, Hyderabad</p>
+                    <span class="project-tag">Park Development</span>
+                </div>
+            </div>
+            <div class="project-item">
+                <img src="assets/maintenance_3.jpg" alt="Year-round Garden Care">
+                <div class="project-overlay">
+                    <h3>Premium Garden Maintenance</h3>
+                    <p>Annual Contract, Ranchi</p>
+                    <span class="project-tag">Maintenance</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ IMAGE GALLERY STRIP ============ -->
+    <section class="gallery-strip-section" data-aos="fade-up">
+        <div class="text-center">
+            <p class="section-tag">From Our Projects</p>
+            <h2>A Visual <span class="text-gradient">Journey</span></h2>
+        </div>
+        <div class="gallery-strip">
+            <img src="assets/home_landscaping_4.jpg" alt="Garden 1">
+            <img src="assets/park_development_4.jpg" alt="Park 1">
+            <img src="assets/bamboo_user_3.jpg" alt="Bamboo 1">
+            <img src="assets/pergola_gazebo_4.jpg" alt="Pergola 1">
+            <img src="assets/office_landscaping_3.jpg" alt="Office 1">
+            <img src="assets/home_landscaping_5.jpg" alt="Garden 2">
+            <img src="assets/maintenance_4.jpg" alt="Maintenance 1">
+            <img src="assets/park_development_5.jpg" alt="Park 2">
+        </div>
+    </section>
+
+    <!-- ============ REVIEWS SECTION (untouched) ============ -->
+    <section id="reviews" class="section reviews-section">
+        <div class="text-center" data-aos="fade-up">
+            <p class="section-tag" style="color: var(--secondary-color);">Client Testimonials</p>
+            <h2>What Our Clients Say</h2>
+            <p>Trusted by homeowners, resorts, and India's biggest corporations alike.</p>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="stars">★★★★★</div>
+                <p>"LIFO Smart Gardener completely transformed our corporate campus in Mumbai. The office landscaping is stunning and highly professional."</p>
+                <div class="review-user-info">
+                    <img src="assets/client_1.jpg" alt="Rahul Mehta" class="review-avatar">
+                    <div class="review-user-text">
+                        <h4>Rahul Mehta</h4>
+                        <span>Tech Innovations Ltd, Mumbai</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="stars">★★★★★</div>
+                <p>"We hired them for a massive park development project in Hyderabad. Their team's dedication to quality and design is unmatched."</p>
+                <div class="review-user-info">
+                    <img src="assets/client_5.jpg" alt="Vikram Rao" class="review-avatar">
+                    <div class="review-user-text">
+                        <h4>Vikram Rao</h4>
+                        <span>Green City Initiative, Hyderabad</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="stars">★★★★★</div>
+                <p>"The bamboo cottage they built at our resort in Chennai is an absolute masterpiece. Premium quality and finish!"</p>
+                <div class="review-user-info">
+                    <img src="assets/client_3.jpg" alt="Srinivas Iyer" class="review-avatar">
+                    <div class="review-user-text">
+                        <h4>Srinivas Iyer</h4>
+                        <span>Coastal Retreats, Chennai</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="stars">★★★★★</div>
+                <p>"Their home landscaping team set up a beautiful terrace garden for us. The maintenance service is also top-notch."</p>
+                <div class="review-user-info">
+                    <img src="assets/client_2.jpg" alt="Priya Sharma" class="review-avatar">
+                    <div class="review-user-text">
+                        <h4>Priya Sharma</h4>
+                        <span>Residential Client, Delhi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="stars">★★★★★</div>
+                <p>"Highly recommend LIFO for pergola and gazebo installations. Very professional team and transparent process."</p>
+                <div class="review-user-info">
+                    <img src="assets/client_4.jpg" alt="Amit Patel" class="review-avatar">
+                    <div class="review-user-text">
+                        <h4>Amit Patel</h4>
+                        <span>Homeowner, Ahmedabad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CORPORATE CLIENTS SECTION (untouched) ============ -->
+    <section class="clients-section">
+        <div class="animated-bg"></div>
+        <div style="position: relative; z-index: 2;">
+            <p class="section-tag" style="color: var(--secondary-color);" data-aos="fade-up">Our Prestigious Clientele</p>
+            <h2 data-aos="fade-down">Trusted by India's <span class="text-gradient">Giants</span></h2>
+            <p class="clients-desc" data-aos="fade-up">
+                At LIFO Smart Gardener, we take immense pride in crafting world-class landscapes for the pillars of the Indian economy. From majestic corporate headquarters to expansive vertical gardens, we engineer premium greenery that reflects the prestige of India's biggest enterprises. Experience the pinnacle of luxury landscaping tailored for industry leaders.
+            </p>
+            
+            <div class="clients-grid">
+                <div class="client-badge client-reliance" data-aos="flip-up" data-aos-delay="100">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="16" fill="#005da4"/>
+                        <path d="M12 20L20 12L28 20L20 28Z" fill="#e31b23"/>
+                        <text x="44" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="16">RELIANCE</text>
+                    </svg>
+                    <span class="client-name">Reliance Industries</span>
+                </div>
+                <div class="client-badge client-tcs" data-aos="flip-up" data-aos-delay="150">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 30L25 10L40 30" stroke="#00519f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="25" cy="18" r="4" fill="#00a0e9"/>
+                        <text x="48" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="18">TCS</text>
+                    </svg>
+                    <span class="client-name">Tata Consultancy Services</span>
+                </div>
+                <div class="client-badge client-hdfc" data-aos="flip-up" data-aos-delay="200">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="5" y="5" width="30" height="30" rx="4" fill="#1c3f94"/>
+                        <rect x="13" y="13" width="14" height="14" fill="#ed1c24"/>
+                        <text x="44" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="16">HDFC</text>
+                    </svg>
+                    <span class="client-name">HDFC Bank</span>
+                </div>
+                <div class="client-badge client-infosys" data-aos="flip-up" data-aos-delay="250">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 10H30V15H20V25H30V30H10V10Z" fill="#007cc3"/>
+                        <circle cx="35" cy="20" r="3" fill="#ffffff"/>
+                        <text x="42" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="15">Infosys</text>
+                    </svg>
+                    <span class="client-name">Infosys</span>
+                </div>
+                <div class="client-badge client-icici" data-aos="flip-up" data-aos-delay="300">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 10C25 10 30 25 30 30" stroke="#f37021" stroke-width="5" stroke-linecap="round"/>
+                        <circle cx="15" cy="25" r="5" fill="#bf2a36"/>
+                        <text x="42" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="16">ICICI</text>
+                    </svg>
+                    <span class="client-name">ICICI Bank</span>
+                </div>
+                <div class="client-badge client-airtel" data-aos="flip-up" data-aos-delay="350">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 30C10 15 25 10 35 15C35 25 20 30 10 30Z" fill="#e11b22"/>
+                        <text x="44" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="16">airtel</text>
+                    </svg>
+                    <span class="client-name">Bharti Airtel</span>
+                </div>
+                <div class="client-badge client-sbi" data-aos="flip-up" data-aos-delay="400">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="14" stroke="#00a0e9" stroke-width="4"/>
+                        <line x1="20" y1="28" x2="20" y2="34" stroke="#00a0e9" stroke-width="4" stroke-linecap="round"/>
+                        <text x="44" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="18">SBI</text>
+                    </svg>
+                    <span class="client-name">State Bank of India</span>
+                </div>
+                <div class="client-badge client-lt" data-aos="flip-up" data-aos-delay="450">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="5" y="8" width="30" height="24" fill="#ffd200" rx="3"/>
+                        <text x="11" y="25" fill="#000000" font-family="'Outfit', sans-serif" font-weight="900" font-size="14">L&T</text>
+                        <text x="44" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="18">L&T</text>
+                    </svg>
+                    <span class="client-name">Larsen & Toubro</span>
+                </div>
+                <div class="client-badge client-mahindra" data-aos="flip-up" data-aos-delay="500">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 30L20 10L35 30M12 22H28" stroke="#ff0000" stroke-width="3" stroke-linecap="round"/>
+                        <text x="42" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="14">Mahindra</text>
+                    </svg>
+                    <span class="client-name">Mahindra Group</span>
+                </div>
+                <div class="client-badge client-adani" data-aos="flip-up" data-aos-delay="550">
+                    <svg class="logo-svg" width="60" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 20C10 10 20 10 30 20C30 30 20 30 10 20Z" fill="#134380"/>
+                        <circle cx="20" cy="20" r="4" fill="#fbc02d"/>
+                        <text x="44" y="25" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700" font-size="16">adani</text>
+                    </svg>
+                    <span class="client-name">Adani Group</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA BANNER ============ -->
+    <section class="cta-banner" data-aos="fade-up">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Space?</h2>
+            <p>Book a free consultation with our experts today. We'll visit your site, understand your vision, and craft a custom plan just for you — at no cost.</p>
+            <div class="cta-actions">
+                <a href="#" class="btn btn-primary book-btn" style="font-size:1.2rem; padding: 1rem 3rem;">Book Free Consultation</a>
+                <a href="https://wa.me/919718069279" target="_blank" class="btn btn-ghost" style="font-size:1.2rem; padding: 1rem 2.5rem;"><i class="fab fa-whatsapp" style="margin-right:8px;"></i>Chat on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER (untouched) ============ -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>LIFO Smart Gardener</h3>
+                <p>Professional landscaping and bamboo solutions company. We bring nature to your doorstep.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1GU2vVkYbd/" target="_blank" class="social-icon facebook" data-aos="zoom-in" data-aos-delay="100"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/lifosmartgardener?igsh=Y2trOXdmampicnpi" target="_blank" class="social-icon instagram" data-aos="zoom-in" data-aos-delay="200"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/919718069279" target="_blank" class="social-icon whatsapp-footer" data-aos="zoom-in" data-aos-delay="300"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><strong>📍</strong> Shop No. 210, 1st Floor, Blue Diamond apartment, Kachnartoli, Abdul Kalam Chowk, near Axis Bank, Singh More, Hesag, Ranchi, Jharkhand 834003</p>
+                <p><strong>📞</strong> +91 9718069279</p>
+                <p><strong>📞</strong> +91 8383939434</p>
+                <p><strong>✉️</strong> lifosmartgardener@gmail.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <ul style="list-style:none; padding:0;">
+                    <li style="margin-bottom:10px;"><a href="home-landscaping.html">Home Landscaping</a></li>
+                    <li style="margin-bottom:10px;"><a href="pergola-gazebo.html">Pergola / Gazebo</a></li>
+                    <li style="margin-bottom:10px;"><a href="park-development.html">Park Development</a></li>
+                    <li style="margin-bottom:10px;"><a href="office-landscaping.html">Office Landscaping</a></li>
+                    <li style="margin-bottom:10px;"><a href="maintenance.html">Maintenance</a></li>
+                    <li style="margin-bottom:10px;"><a href="bamboo-work.html">Bamboo Work</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Actions</h3>
+                <ul style="list-style:none; padding:0;">
+                    <li style="margin-bottom:10px;"><a href="#" class="book-btn">Book Appointment</a></li>
+                    <li style="margin-bottom:10px;"><a href="#reviews">Client Reviews</a></li>
+                    <li style="margin-bottom:10px;"><a href="#why-us">Why Choose Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LIFO Smart Gardener. All Rights Reserved. | Crafted with 🌿 in Ranchi, Jharkhand</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 style="margin-bottom: 20px; color: var(--secondary-color);">Book a Consultation</h3>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required placeholder="Your phone number">
+                </div>
+                <div class="form-group">
+                    <label>Service Required</label>
+                    <select required>
+                        <option value="">Select a service</option>
+                        <option value="home">Home Landscaping</option>
+                        <option value="pergola">Pergola / Gazebo</option>
+                        <option value="park">Park Development</option>
+                        <option value="office">Office Landscaping</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="bamboo">Bamboo Work</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Project Details / Address</label>
+                    <textarea required placeholder="Briefly describe your project or enter your address for a site visit"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919718069279" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 80, duration: 900, easing: 'ease-out-cubic' });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

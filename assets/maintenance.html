@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance | LIFO Smart Gardener</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { background-image: url('assets/maintenance.jpg'); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html" class="logo-text">
+                <img src="assets/logo.jpg" alt="LIFO Smart Gardener Logo" class="logo-img">
+                LIFO <span>Smart Gardener</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="#" class="btn btn-primary book-btn">Book Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>Maintenance</h1>
+    </div>
+
+    <div class="page-content">
+        <h2>Expert Garden Maintenance</h2>
+        <p>A beautiful landscape requires consistent, professional care. Our maintenance teams ensure your gardens, parks, and corporate green spaces look vibrant all year round.</p>
+        <p>We provide comprehensive maintenance packages including:</p>
+        <ul>
+            <li>✔ Regular Lawn Mowing and Edging</li>
+            <li>✔ Pruning, Trimming, and Weed Control</li>
+            <li>✔ Fertilization and Pest Management</li>
+            <li>✔ Seasonal Planting and Replacements</li>
+        </ul>
+        <br>
+        <a href="#" class="btn btn-primary book-btn">Book a Consultation</a>
+    </div>
+
+    <!-- Image Gallery Section -->
+    <section class="gallery-section">
+        <div class="text-center">
+            <h2>Our Project Gallery</h2>
+            <p>Take a look at our professional maintenance teams working across various projects in India.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="assets/maintenance.jpg" alt="Maintenance Project 1"></div>
+            <div class="gallery-item"><img src="assets/maintenance_2.jpg" alt="Maintenance Project 2"></div>
+            <div class="gallery-item"><img src="assets/maintenance_3.jpg" alt="Maintenance Project 3"></div>
+            <div class="gallery-item"><img src="assets/maintenance_4.jpg" alt="Maintenance Project 4"></div>
+            <div class="gallery-item"><img src="assets/maintenance_5.jpg" alt="Maintenance Project 5"></div>
+            <div class="gallery-item"><img src="assets/maintenance_6.jpg" alt="Maintenance Project 6"></div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 style="margin-bottom: 20px; color: var(--primary-dark);">Book a Consultation</h3>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required>
+                </div>
+                <div class="form-group">
+                    <label>Service Required</label>
+                    <input type="text" value="Maintenance" readonly style="background:#eee;">
+                </div>
+                <div class="form-group">
+                    <label>Project Details / Address</label>
+                    <textarea required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

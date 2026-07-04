@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Park Development | LIFO Smart Gardener</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { background-image: url('assets/park_development.jpg'); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html" class="logo-text">
+                <img src="assets/logo.jpg" alt="LIFO Smart Gardener Logo" class="logo-img">
+                LIFO <span>Smart Gardener</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="#" class="btn btn-primary book-btn">Book Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>Park Development</h1>
+    </div>
+
+    <div class="page-content">
+        <h2>Large-Scale Public & Private Parks</h2>
+        <p>LIFO Smart Gardener has extensive experience in developing large-scale parks for communities, municipalities, and private townships across India. We focus on creating sustainable, engaging, and beautiful environments for people to enjoy.</p>
+        <p>Our comprehensive approach includes:</p>
+        <ul>
+            <li>✔ Landscape Architecture & Planning</li>
+            <li>✔ Walkway and Pathway construction</li>
+            <li>✔ Large-scale plantation and turfing</li>
+            <li>✔ Eco-friendly irrigation systems</li>
+        </ul>
+        <br>
+        <a href="#" class="btn btn-primary book-btn">Book a Consultation</a>
+    </div>
+
+    <!-- Image Gallery Section -->
+    <section class="gallery-section">
+        <div class="text-center">
+            <h2>Our Project Gallery</h2>
+            <p>Take a look at some of our community park development projects across India.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="assets/park_development.jpg" alt="Park Project 1"></div>
+            <div class="gallery-item"><img src="assets/park_development_2.jpg" alt="Park Project 2"></div>
+            <div class="gallery-item"><img src="assets/park_development_3.jpg" alt="Park Project 3"></div>
+            <div class="gallery-item"><img src="assets/park_development_4.jpg" alt="Park Project 4"></div>
+            <div class="gallery-item"><img src="assets/park_development_5.jpg" alt="Park Project 5"></div>
+            <div class="gallery-item"><img src="assets/park_development_6.jpg" alt="Park Project 6"></div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 style="margin-bottom: 20px; color: var(--primary-dark);">Book a Consultation</h3>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required>
+                </div>
+                <div class="form-group">
+                    <label>Service Required</label>
+                    <input type="text" value="Park Development" readonly style="background:#eee;">
+                </div>
+                <div class="form-group">
+                    <label>Project Details / Address</label>
+                    <textarea required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
